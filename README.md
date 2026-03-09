@@ -100,3 +100,39 @@ If not, it simply reflects the moment back to you.
 ---
 
 ## Project Structure
+lib/ │ ├── core/ ├── models/ ├── services/ ├── screens/ ├── widgets/ │ └── main.dart
+
+---
+
+## Permissions Used
+
+Reclaim requires several Android permissions to detect usage patterns:
+
+- Usage Access (`PACKAGE_USAGE_STATS`)
+- Overlay Permission (`SYSTEM_ALERT_WINDOW`)
+- Foreground Service
+- Notification Permission
+
+These are required to enable the interruption system.
+
+---
+
+## Status
+
+Early development.
+
+This project is currently focused on building the core **behavior interruption engine**.
+
+---
+
+## Contributing
+
+This project is experimental and evolving.
+
+Ideas, improvements, and feedback are welcome.
+
+---
+
+## License
+
+MIT License
