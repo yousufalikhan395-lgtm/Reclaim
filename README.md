@@ -1,17 +1,102 @@
-# reclaim
+# Reclaim
 
-A new Flutter project.
+<p align="center">
+  <img src="assets/logo.png" width="140" alt="Reclaim Logo">
+</p>
 
-## Getting Started
+<p align="center">
+Interrupt unconscious scrolling. Reclaim your time.
+</p>
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Overview
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+**Reclaim** is an Android application designed to interrupt mindless phone usage and bring awareness back to how you spend your time.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Most phone usage isn't intentional.  
+It happens through small, unconscious actions — opening apps, scrolling for a few seconds, unlocking the phone repeatedly.
+
+These moments feel small individually but accumulate into hours.
+
+Reclaim detects this **behavioral drift** and introduces a moment of choice.
+
+---
+
+## Core Idea
+
+When the app detects that you are drifting into unconscious usage, it interrupts with a simple prompt:
+
+> You've been here for a while.
+
+Instead of continuing the scroll automatically, you are given three options:
+
+• Choose a small meaningful task  
+• Snooze the interruption  
+• Continue intentionally
+
+The goal is **awareness, not restriction.**
+
+---
+
+## Philosophy
+
+Reclaim intentionally avoids typical productivity mechanics.
+
+No streaks.  
+No points.  
+No rewards.  
+No analytics pressure.
+
+Just:
+
+- Awareness
+- Intentional choice
+- Reflection
+
+---
+
+## Features (V1)
+
+- Mindless usage detection
+- Full-screen interruption overlay
+- Personal task list
+- Random task suggestion
+- Intentional usage mode
+- Snooze system
+- Post-task reflection
+- Fully local data storage
+
+No accounts.  
+No cloud sync.  
+No tracking.
+
+---
+
+## How It Works
+
+Reclaim monitors phone usage patterns and looks for early signs of unconscious behavior:
+
+- Extended time spent in distracting apps
+- Multiple short unlock sessions within a short time window
+
+When these patterns are detected, a **full-screen interruption** appears with randomly selected tasks from your personal task list.
+
+After choosing a task, Reclaim later asks:
+
+**Did you do it?**
+
+If not, it simply reflects the moment back to you.
+
+---
+
+## Tech Stack
+
+- **Flutter**
+- Android **UsageStatsManager**
+- Android **Overlay System**
+- **SharedPreferences** for local storage
+
+---
+
+## Project Structure
