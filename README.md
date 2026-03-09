@@ -1,7 +1,7 @@
 # Reclaim
 
 <p align="center">
-  <img src="assets/logo.png" width="140" alt="Reclaim Logo">
+  <img src="logo.png" width="140" alt="Reclaim Logo">
 </p>
 
 <p align="center">
